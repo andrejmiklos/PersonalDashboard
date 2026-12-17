@@ -10,11 +10,11 @@
   "dependencies": {
     "@dashboard/shared": "*",
     "hono": "^4.13.9",
-    "suncalc": "^2.0.2",
+    "suncalc": "^2.1.4",
     "zod": "^4.6.5"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260923.1",
-    "@types/node": "^22.20.4"
+    "@types/node": "^22.20.8"
   }
 }
